@@ -9,7 +9,9 @@
 
 可嵌入的浏览器端 Excel 风格电子表格。架构仿 ProseMirror：**一切皆状态（State）+ 事务（Transaction）+ 插件（Plugin）**，视图只是状态的投影。
 
-[在线演示](https://ximing.github.io/xexcel/) · [npm `@xexcel/react`](https://www.npmjs.com/package/@xexcel/react) · [贡献指南](./CONTRIBUTING.zh-CN.md)
+[在线演示](https://ximing.github.io/xexcel/) · [npm `@xexcel/react`](https://www.npmjs.com/package/@xexcel/react) · [贡献指南](./CONTRIBUTING.zh-CN.md) · [公式与渲染原理](https://ximing.ren/works/xexcel/)
+
+打开「销售」样表。先选 **D2** 看 `=B2*C2`，再选 **D12** 看 `=SUM(D2:D11)`。把 C2 里的数量加一，这一行的金额和合计都应增加 5,999。撤销一次就能恢复样表。
 
 ![xexcel 界面截图](docs/images/screenshot.png)
 

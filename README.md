@@ -9,7 +9,9 @@ English | [简体中文](./README.zh-CN.md)
 
 Embeddable Excel-style spreadsheet for the browser. Architecture follows ProseMirror: **everything is State + Transaction + Plugin**; the view is only a projection of state.
 
-[Live demo](https://ximing.github.io/xexcel/) · [npm `@xexcel/react`](https://www.npmjs.com/package/@xexcel/react) · [Contributing](./CONTRIBUTING.md)
+[Live demo](https://ximing.github.io/xexcel/) · [npm `@xexcel/react`](https://www.npmjs.com/package/@xexcel/react) · [Contributing](./CONTRIBUTING.md) · [Inside the formula engine (中文)](https://ximing.ren/works/xexcel/)
+
+In the sample sales sheet, select **D2** to see `=B2*C2`, then **D12** to see `=SUM(D2:D11)`. Increase the quantity in C2 by one. The row amount and the total should both increase by 5,999. Undo the edit to restore the sample.
 
 ![xexcel screenshot](docs/images/screenshot.png)
 
